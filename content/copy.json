@@ -1,0 +1,247 @@
+{
+  "contact": {
+    "phoneDisplay": "+506 8622 5374",
+    "whatsapp": "https://wa.me/50686225374",
+    "tel": "tel:+50686225374"
+  },
+  "stops": [
+    {
+      "id": "recepcion",
+      "es": {
+        "title": "Recepción",
+        "kicker": "Antes del 4×4",
+        "transcript": "Está en la recepción de La Piedra del Indio, en San Miguel de Tilarán. Esta voz es una muestra: la familia la va a cambiar por la suya. Desde aquí, un cuatro por cuatro de la finca recorre unos dos kilómetros y medio hasta el inicio del sendero. Lleve zapatos cómodos, traje de baño y agua. Si necesita bastón, puede pedirlo antes de salir."
+      },
+      "en": {
+        "title": "Reception",
+        "kicker": "Before the 4×4",
+        "transcript": "You are at the reception of La Piedra del Indio, in San Miguel de Tilarán. This voice is a sample. The family will replace it with their own. From here, a farm four by four drives about two and a half kilometers to the start of the trail. Bring comfortable shoes, a swimsuit, and water. If you need a walking stick, you can ask for one before you leave."
+      }
+    },
+    {
+      "id": "inicio",
+      "es": {
+        "title": "Inicio del sendero",
+        "kicker": "El camino a pie",
+        "transcript": "Aquí empieza el sendero a pie. El camino pasa por cuatro cataratas y toma unos cuarenta y cinco minutos. El último ingreso es a las cuatro de la tarde. La finca abre de ocho de la mañana a cinco de la tarde. En las pozas se puede nadar, y en al menos una catarata se puede caminar detrás del agua. Estas horas son del sendero a pie, no de la cabalgata."
+      },
+      "en": {
+        "title": "Trailhead",
+        "kicker": "The walk starts",
+        "transcript": "The walking trail starts here. It passes four waterfalls and takes about forty-five minutes. The last entry is at four in the afternoon. The farm is open from eight in the morning until five in the afternoon. You can swim in the pools, and at least at one waterfall you can walk behind the water. These times are for the walking trail, not for the horseback ride."
+      }
+    },
+    {
+      "id": "catarata-1",
+      "es": {
+        "title": "Catarata 1",
+        "kicker": "Una de cuatro",
+        "transcript": "Catarata uno, de cuatro. Puede detenerse, escuchar el agua y nadar en la poza."
+      },
+      "en": {
+        "title": "Waterfall 1",
+        "kicker": "One of four",
+        "transcript": "Waterfall one of four. You can stop, listen to the water, and swim in the pool."
+      }
+    },
+    {
+      "id": "catarata-2",
+      "es": {
+        "title": "Catarata 2",
+        "kicker": "Una de cuatro",
+        "transcript": "Catarata dos, de cuatro. El sendero sigue entre las caídas. Aquí hay otra poza para nadar."
+      },
+      "en": {
+        "title": "Waterfall 2",
+        "kicker": "One of four",
+        "transcript": "Waterfall two of four. The trail continues between the falls. Here there is another pool for swimming."
+      }
+    },
+    {
+      "id": "catarata-3",
+      "es": {
+        "title": "Catarata 3",
+        "kicker": "Una de cuatro",
+        "transcript": "Catarata tres, de cuatro. Otra parada del mismo camino, con agua para nadar. Siga después por el sendero."
+      },
+      "en": {
+        "title": "Waterfall 3",
+        "kicker": "One of four",
+        "transcript": "Waterfall three of four. Another stop on the same walk, with water for swimming. Then keep to the trail."
+      }
+    },
+    {
+      "id": "catarata-4",
+      "es": {
+        "title": "Catarata 4",
+        "kicker": "Una de cuatro",
+        "transcript": "Catarata cuatro, de cuatro. Con esta se completan las cataratas del recorrido. En al menos una de las cuatro se puede caminar detrás del agua, solo donde se indica en el lugar."
+      },
+      "en": {
+        "title": "Waterfall 4",
+        "kicker": "One of four",
+        "transcript": "Waterfall four of four. This completes the waterfalls on the walk. At least at one of the four, you can walk behind the water. Do that only where it is indicated on site."
+      }
+    },
+    {
+      "id": "petroglifo",
+      "es": {
+        "title": "Petroglifos",
+        "kicker": "Las piedras del recorrido",
+        "transcript": "Estas son las piedras con petroglifos. Forman parte del sendero. Obsérvelas con calma. Lo que se puede contar de ellas lo dice la familia, no este teléfono."
+      },
+      "en": {
+        "title": "Petroglyphs",
+        "kicker": "Stones on the trail",
+        "transcript": "These are the stones with petroglyphs. They are part of the trail. Look at them calmly. What can be said about them comes from the family, not from this phone."
+      }
+    },
+    {
+      "id": "regreso",
+      "es": {
+        "title": "Regreso",
+        "kicker": "Hacia la recepción",
+        "transcript": "El regreso lleva de nuevo al cuatro por cuatro y a la recepción. Si desea comer, en la recepción hay almuerzo de la familia, con costo aparte. El precio del ingreso y de la comida se confirma con la familia. Ellos responden el mensaje o la llamada a mano."
+      },
+      "en": {
+        "title": "Return",
+        "kicker": "Back to reception",
+        "transcript": "The way back leads to the four by four and to reception. If you want to eat, reception serves a family lunch, paid separately. The family confirms the price of the visit and of the meal. They answer the message or the call themselves."
+      }
+    }
+  ],
+  "ui": {
+    "es": {
+      "brand": "La Piedra del Indio",
+      "place": "Tilarán, Costa Rica",
+      "homeTitle": "Compañera de sendero",
+      "homeLede": "Cuando no hay un guía al lado, el teléfono lleva un audio corto de la familia en cada parada.",
+      "chips": ["4 cataratas", "Unos 45 min", "Sin señal"],
+      "homeCta": "Preparar la visita",
+      "homeReadyCta": "Ir al recorrido",
+      "homeFactsCta": "Datos del sendero",
+      "seeTrail": "Ver el recorrido",
+      "langLabel": "Idioma",
+      "prepararTitle": "Antes de salir",
+      "prepararIntro": "Desde la recepción, un 4×4 de la finca recorre unos 2,5 km hasta donde empieza el sendero. El camino de las cataratas no sale del estacionamiento.",
+      "factOpenLabel": "Abierto",
+      "factOpen": "Todos los días, 8:00 a. m. – 5:00 p. m.",
+      "factLastLabel": "Último ingreso al sendero",
+      "factLast": "4:00 p. m.",
+      "factTimeLabel": "Duración del sendero",
+      "factTime": "Unos 45 minutos",
+      "factBringLabel": "Lleve",
+      "factBring": "Zapatos cómodos, traje de baño y agua",
+      "factStickLabel": "Bastón",
+      "factStick": "Hay en recepción, si hace falta",
+      "trailNote": "El último ingreso a las 4:00 p. m. y los 45 minutos son del sendero a pie. No son la regla de la cabalgata.",
+      "priceTitle": "Precio",
+      "priceBody": "El precio se confirma con la familia. Esta aplicación no cobra ni aparta el cupo.",
+      "askPrice": "Preguntar el precio",
+      "call": "Llamar",
+      "reserveNote": "La familia responde a mano.",
+      "downloadTitle": "Descargue aquí, con wifi",
+      "downloadBody": "Hágalo antes de subir al 4×4. El paquete pesa unos 10 MB. En el sendero los relatos suenan igual, aunque el teléfono esté en modo avión.",
+      "downloadCta": "Descargar relatos",
+      "downloadWorking": "Guardando {n} de {total}",
+      "downloadDone": "Listo. Puede seguir sin señal.",
+      "downloadNext": "Ver el recorrido",
+      "downloadAgain": "Volver a descargar",
+      "downloadFail": "No se pudo guardar. Inténtelo de nuevo con wifi, en la recepción.",
+      "trailTitle": "Recorrido",
+      "trailIntro": "Toque la parada en la que está. Si más adelante hay códigos impresos en el lugar, también puede escanearlos.",
+      "trailSample": "La voz es una muestra. En cada parada, la familia grabará su propio relato.",
+      "codesLink": "Códigos para imprimir",
+      "needPackage": "Para escucharlo sin señal, descargue el paquete antes del 4×4.",
+      "goDownload": "Ir a la descarga",
+      "heardCount": "{n} de {total} escuchadas",
+      "heard": "Escuchada",
+      "stopMeta": "Parada {n} de {total}",
+      "sampleBadge": "Muestra · la familia graba la voz definitiva",
+      "listen": "Escuchar",
+      "pause": "Pausa",
+      "prev": "Anterior",
+      "next": "Siguiente",
+      "backTrail": "Volver al recorrido",
+      "transcriptLabel": "Texto del audio",
+      "audioError": "No se pudo reproducir el audio. El texto de la parada está aquí.",
+      "missingStop": "Esa parada no está en el recorrido",
+      "codesTitle": "Códigos del sendero",
+      "codesBody": "Cada código abre esa parada. Hoy apuntan a esta copia. Cuando la aplicación tenga su dirección pública, imprímalos de nuevo y péguelos en el lugar.",
+      "print": "Imprimir",
+      "qrPending": "Preparando códigos…",
+      "qrFail": "No se pudieron armar los códigos. Puede seguir por la lista del recorrido.",
+      "offlineReady": "Sin señal · los relatos siguen en el teléfono",
+      "offlineMissing": "Sin señal · descargue el paquete en la recepción",
+      "onlineReady": "Con señal · paquete listo para el sendero",
+      "onlineMissing": "Con señal · el paquete todavía no está en el teléfono",
+      "prototypeNote": "Prototipo. Los audios son una muestra para escuchar el recorrido. La voz definitiva la graba la familia."
+    },
+    "en": {
+      "brand": "La Piedra del Indio",
+      "place": "Tilarán, Costa Rica",
+      "homeTitle": "Trail companion",
+      "homeLede": "When there is no guide beside you, the phone carries a short recording from the family at each stop.",
+      "chips": ["4 waterfalls", "About 45 min", "No signal"],
+      "homeCta": "Prepare the visit",
+      "homeReadyCta": "Go to the trail",
+      "homeFactsCta": "Trail details",
+      "seeTrail": "See the trail",
+      "langLabel": "Language",
+      "prepararTitle": "Before you leave",
+      "prepararIntro": "From reception, a farm 4×4 drives about 2.5 km to where the trail starts. The walk to the waterfalls does not begin at the parking lot.",
+      "factOpenLabel": "Open",
+      "factOpen": "Every day, 8:00 a.m. – 5:00 p.m.",
+      "factLastLabel": "Last entry to the trail",
+      "factLast": "4:00 p.m.",
+      "factTimeLabel": "Time on the trail",
+      "factTime": "About 45 minutes",
+      "factBringLabel": "Bring",
+      "factBring": "Comfortable shoes, a swimsuit, and water",
+      "factStickLabel": "Walking stick",
+      "factStick": "Available at reception if you need one",
+      "trailNote": "The 4:00 p.m. last entry and the 45 minutes are for the walking trail. They are not the rule for the horseback ride.",
+      "priceTitle": "Price",
+      "priceBody": "The family confirms the price. This app does not charge and does not hold a place.",
+      "askPrice": "Ask the price",
+      "call": "Call",
+      "reserveNote": "The family answers themselves.",
+      "downloadTitle": "Download here, on wifi",
+      "downloadBody": "Do it before getting on the 4×4. The package is about 10 MB. On the trail, the stories play the same way even if the phone is in airplane mode.",
+      "downloadCta": "Download stories",
+      "downloadWorking": "Saving {n} of {total}",
+      "downloadDone": "Ready. You can continue with no signal.",
+      "downloadNext": "See the trail",
+      "downloadAgain": "Download again",
+      "downloadFail": "Could not save the package. Try again on wifi, at reception.",
+      "trailTitle": "Trail",
+      "trailIntro": "Tap the stop where you are. If printed codes are placed along the path later, you can scan those too.",
+      "trailSample": "The voice is a sample. At each stop, the family will record their own story.",
+      "codesLink": "Codes to print",
+      "needPackage": "To hear it with no signal, download the package before the 4×4.",
+      "goDownload": "Go to the download",
+      "heardCount": "{n} of {total} heard",
+      "heard": "Heard",
+      "stopMeta": "Stop {n} of {total}",
+      "sampleBadge": "Sample · the family records the final voice",
+      "listen": "Listen",
+      "pause": "Pause",
+      "prev": "Previous",
+      "next": "Next",
+      "backTrail": "Back to the trail",
+      "transcriptLabel": "Audio text",
+      "audioError": "The audio could not play. The text of this stop is below.",
+      "missingStop": "That stop is not on the trail",
+      "codesTitle": "Trail codes",
+      "codesBody": "Each code opens that stop. Right now they point to this copy. When the app has its public address, print them again and place them on the trail.",
+      "print": "Print",
+      "qrPending": "Preparing codes…",
+      "qrFail": "The codes could not be built. You can still use the trail list.",
+      "offlineReady": "No signal · the stories are still on the phone",
+      "offlineMissing": "No signal · download the package at reception",
+      "onlineReady": "Signal · package ready for the trail",
+      "onlineMissing": "Signal · the package is not on the phone yet",
+      "prototypeNote": "Prototype. These recordings are a sample so you can hear the trail. The family records the final voice."
+    }
+  }
+}
