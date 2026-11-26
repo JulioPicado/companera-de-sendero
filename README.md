@@ -2,7 +2,7 @@
 
 Prototipo de la compañera de sendero de La Piedra del Indio Waterfalls, en San Miguel de Tilarán. Es para quien camina las cataratas por su cuenta: un audio corto en cada parada, descargado en la recepción, usable sin señal.
 
-La voz que suena ahora es una muestra generada para probar el recorrido. La definitiva la graba la familia. La aplicación no interpreta los petroglifos, no cobra y no aparta cupos.
+La voz que suena ahora es una muestra generada para probar el recorrido. La definitiva la graba la familia. La aplicación no interpreta los petroglifos y no habla de precios: se entrega cuando la visita ya está pagada. Abre en inglés.
 
 ## Cómo abrirla
 
@@ -20,7 +20,7 @@ Después abra http://localhost:8765/ en el teléfono o en el navegador. No la ab
 2. Active el modo avión.
 3. Abra de nuevo el recorrido y compruebe que cada parada suena igual.
 
-Las 4:00 p. m. y los 45 minutos que muestra la aplicación son del sendero a pie, no de la cabalgata.
+El sendero mide 800 metros de ida y otros 800 metros de subida. La duración mínima es de unos 45 minutos y se puede extender. Esas indicaciones son del sendero a pie, no de la cabalgata.
 
 ## Reemplazar los audios
 

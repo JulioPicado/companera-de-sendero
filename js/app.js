@@ -1,8 +1,8 @@
 (function () {
-  const CACHE = 'companera-v1';
+  const CACHE = 'companera-v2';
   const app = document.getElementById('app');
   let copy = null;
-  let lang = localStorage.getItem('companera-lang') === 'en' ? 'en' : 'es';
+  let lang = localStorage.getItem('companera-lang') === 'es' ? 'es' : 'en';
   let heard = loadHeard();
   let online = navigator.onLine;
   let packageReady = false;
@@ -83,8 +83,8 @@
   function langSwitch() {
     const ui = t();
     return '<div class="langs" role="group" aria-label="' + esc(ui.langLabel) + '">'
-      + '<button type="button" data-lang="es" aria-pressed="' + (lang === 'es') + '">Español</button>'
       + '<button type="button" data-lang="en" aria-pressed="' + (lang === 'en') + '">English</button>'
+      + '<button type="button" data-lang="es" aria-pressed="' + (lang === 'es') + '">Español</button>'
       + '</div>';
   }
 
@@ -122,7 +122,6 @@
 
   function viewPreparar() {
     const ui = t();
-    const c = copy.contact;
     const download = packageReady
       ? '<p class="done">' + esc(ui.downloadDone) + '</p><div class="actions"><a class="primary" href="#/recorrido">' + esc(ui.downloadNext) + '</a><button type="button" class="ghost" data-download>' + esc(ui.downloadAgain) + '</button></div>'
       : '<h2>' + esc(ui.downloadTitle) + '</h2><p>' + esc(ui.downloadBody) + '</p><div class="actions"><button type="button" class="primary" data-download>' + esc(ui.downloadCta) + '</button></div>';
@@ -131,13 +130,11 @@
       + '<ul class="facts">'
       + fact(ui.factOpenLabel, ui.factOpen)
       + fact(ui.factLastLabel, ui.factLast)
+      + fact(ui.factDistanceLabel, ui.factDistance)
       + fact(ui.factTimeLabel, ui.factTime)
       + fact(ui.factBringLabel, ui.factBring)
       + fact(ui.factStickLabel, ui.factStick)
       + '</ul><p class="note">' + esc(ui.trailNote) + '</p>'
-      + '<section class="card"><h2>' + esc(ui.priceTitle) + '</h2><p>' + esc(ui.priceBody) + '</p><p class="phone">' + esc(c.phoneDisplay) + '</p>'
-      + '<div class="actions"><a class="ghost" href="' + esc(c.whatsapp) + '" target="_blank" rel="noopener">' + esc(ui.askPrice) + '</a>'
-      + '<a class="ghost" href="' + esc(c.tel) + '">' + esc(ui.call) + '</a></div><p class="fine-ink">' + esc(ui.reserveNote) + '</p></section>'
       + '<section class="card">' + download
       + '<div class="bar" id="dl-bar" hidden><span id="dl-fill"></span></div><p id="dl-status" class="status" role="status"></p></section>'
       + '<p class="fine-ink">' + esc(ui.prototypeNote) + '</p></section>';

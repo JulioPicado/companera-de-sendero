@@ -1,5 +1,5 @@
 /* Companera de sendero — cache name must match js/app.js */
-const CACHE = 'companera-v1';
+const CACHE = 'companera-v2';
 
 self.addEventListener('install', (event) => {
   event.waitUntil(self.skipWaiting());
